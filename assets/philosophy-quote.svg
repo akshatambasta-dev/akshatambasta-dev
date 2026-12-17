@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 98" width="960" height="98" role="img" aria-label="Working Builder Principle Quote">
+  <rect x="1" y="1" width="958" height="96" rx="14" fill="#0B0B0B" stroke="#2D1A1E" stroke-width="1.5" />
+  <rect x="20" y="20" width="4" height="58" rx="2" fill="#F7DF67" />
+  <rect x="20" y="20" width="4" height="24" rx="2" fill="#D63B4D" />
+  <text x="42" y="45" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic" fill="#F8F1E7">
+    “Technology becomes meaningful when it solves problems that matter.”
+  </text>
+  <text x="42" y="71" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#F7DF67">
+    — WORKING BUILDER PRINCIPLE · AKSHATAMBASTA.IN
+  </text>
+</svg>
